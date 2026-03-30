@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZimiseTPX Stationery - Chatbot Assistant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                ZimiseTPX Stationery
+            </div>
+            <div class="actions">
+                <a href="#" class="action-btn" id="cartBtn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    Cart
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <a href="profile.html" class="action-btn">
+                    <i class="fa-solid fa-user"></i>
+                    Profile
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="divider"></div>
+
+    <nav class="center-menu">
+        <a href="index.html">HOME</a>
+        <a href="ecd.html">ECD</a>
+        <a href="shop.html">SHOP</a>
+        <a href="chatbot.html">CHATBOT</a>
+    </nav>
+
+    <div class="page-container">
+        <div class="chat-header">
+            <h1><i class="fa-solid fa-robot"></i> Zimise Assistant</h1>
+            <p>Ask me anything about our products, rentals, or services!</p>
+        </div>
+        
+        <div class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <i class="fa-solid fa-robot"></i> Hello! I'm Zimise Assistant. How can I help you today?<br><br>
+                        You can ask me about:<br>
+                        • 📚 Stationery products and pricing<br>
+                        • 🖨️ Printer rentals for ECD centres<br>
+                        • 🚚 Shipping and delivery times<br>
+                        • 🔄 Returns and exchanges<br>
+                        • 💰 Savings Pocket<br>
+                        • 📝 Account and orders
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" class="chat-input" id="chatInput" placeholder="Type your message here..." autocomplete="off">
+                <button class="send-btn" id="sendBtn">
+                    <i class="fa-solid fa-paper-plane"></i> Send
+                </button>
+            </div>
+        </div>
+
+        <!-- Quick Questions Section -->
+        <div class="quick-questions">
+            <h3><i class="fa-solid fa-bolt"></i> Quick Questions</h3>
+            <div class="quick-buttons">
+                <button class="quick-question" data-question="What products do you sell?">📚 What products do you sell?</button>
+                <button class="quick-question" data-question="How much are printer rentals?">🖨️ Printer rental prices?</button>
+                <button class="quick-question" data-question="What is the delivery time?">🚚 Delivery time?</button>
+                <button class="quick-question" data-question="How do I return an item?">🔄 Return policy?</button>
+                <button class="quick-question" data-question="How does Savings Pocket work?">💰 Savings Pocket info</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZimiseTPX Stationery - Checkout</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                ZimiseTPX Stationery
+            </div>
+            <div class="actions">
+                <a href="#" class="action-btn" id="cartBtn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    Cart
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <a href="profile.html" class="action-btn">
+                    <i class="fa-solid fa-user"></i>
+                    Profile
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="divider"></div>
+
+    <nav class="center-menu">
+        <a href="index.html">HOME</a>
+        <a href="ecd.html">ECD</a>
+        <a href="shop.html">SHOP</a>
+        <a href="chatbot.html">CHATBOT</a>
+    </nav>
+
+    <div class="page-container">
+        <div class="checkout-section">
+            <h1><i class="fa-solid fa-credit-card"></i> Checkout</h1>
+            
+            <div class="checkout-container">
+                <div class="checkout-left">
+                    <div class="order-summary">
+                        <h3>Order Summary</h3>
+                        <div id="checkoutItems" class="checkout-items"></div>
+                        <div class="order-total"><span>Subtotal:</span> <span id="checkoutSubtotal">R0.00</span></div>
+                        <div class="order-total"><span>Delivery Fee:</span> <span id="deliveryFee">R50.00</span></div>
+                        <div class="order-total grand-total"><span>Total:</span> <span id="checkoutTotal">R0.00</span></div>
+                    </div>
+
+                    <div class="use-savings">
+                        <h3><i class="fa-solid fa-piggy-bank"></i> Use Savings</h3>
+                        <div class="savings-info">
+                            <p>Available Savings: <strong id="availableSavings">R0.00</strong></p>
+                            <div class="savings-input">
+                                <input type="number" id="savingsAmount" placeholder="Amount to use from savings" step="0.01">
+                                <button id="applySavingsBtn" class="apply-savings">Apply</button>
+                            </div>
+                            <p id="savingsMessage" class="savings-message"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checkout-right">
+                    <div class="delivery-details">
+                        <h3><i class="fa-solid fa-truck"></i> Delivery Details</h3>
+                        <form id="checkoutForm">
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Delivery Address</label>
+                                <textarea id="address" rows="3" placeholder="Street address, suburb, city, postal code" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="paymentMethod">Payment Method</label>
+                                <select id="paymentMethod">
+                                    <option value="savings">Use Savings Pocket</option>
+                                    <option value="credit_card">Credit Card</option>
+                                    <option value="eft">EFT / Bank Transfer</option>
+                                    <option value="cash">Cash on Delivery</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="place-order-btn"><i class="fa-solid fa-check-circle"></i> Place Order</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

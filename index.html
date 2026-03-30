@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZimiseTPX Stationery - Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                ZimiseTPX Stationery
+            </div>
+            <div class="actions">
+                <a href="#" class="action-btn" id="cartBtn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    Cart
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <a href="profile.html" class="action-btn" id="profileBtn">
+                    <i class="fa-solid fa-user"></i>
+                    Profile
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="divider"></div>
+
+    <nav class="center-menu">
+        <a href="index.html">HOME</a>
+        <a href="ecd.html">ECD</a>
+        <a href="shop.html">SHOP</a>
+        <a href="chatbot.html">CHATBOT</a>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-buttons">
+            <a href="shop.html" class="hero-btn">
+                SHOP NOW
+            </a>
+            <a href="ecd.html" class="hero-btn">
+                ECD RENTALS
+            </a>
+        </div>
+    </section>
+
+    <div class="page-container">
+        <div class="featured-header">
+            <h2>✨ Featured Products</h2>
+            <p>Discover our most popular stationery items</p>
+        </div>
+        <div class="featured-products-grid" id="featuredProducts">
+            <!-- Products will be loaded dynamically -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

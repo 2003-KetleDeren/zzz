@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZimiseTPX Stationery - My Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                ZimiseTPX Stationery
+            </div>
+            <div class="actions">
+                <a href="#" class="action-btn" id="cartBtn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    Cart
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <a href="profile.html" class="action-btn" id="profileBtn">
+                    <i class="fa-solid fa-user"></i>
+                    Profile
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="divider"></div>
+
+    <nav class="center-menu">
+        <a href="index.html">HOME</a>
+        <a href="ecd.html">ECD</a>
+        <a href="shop.html">SHOP</a>
+        <a href="chatbot.html">CHATBOT</a>
+    </nav>
+
+    <div class="page-container">
+        <div class="profile-section" id="profileSection">
+            <!-- Login/Register Forms (shown when not logged in) -->
+            <div id="authForms" style="display: none;">
+                <div class="auth-toggle">
+                    <button class="auth-tab active" id="loginTabBtn">
+                        <i class="fa-solid fa-sign-in-alt"></i> Login
+                    </button>
+                    <button class="auth-tab" id="registerTabBtn">
+                        <i class="fa-solid fa-user-plus"></i> Register
+                    </button>
+                </div>
+
+                <!-- Login Form -->
+                <div class="auth-form" id="loginForm">
+                    <form id="userLoginForm">
+                        <div class="form-group">
+                            <label for="loginEmail"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                            <input type="email" id="loginEmail" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginPassword"><i class="fa-solid fa-lock"></i> Password</label>
+                            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                        </div>
+                        <button type="submit" class="portal-btn">
+                            <i class="fa-solid fa-sign-in-alt"></i> Login
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Register Form -->
+                <div class="auth-form" id="registerForm" style="display: none;">
+                    <form id="userRegisterForm">
+                        <div class="form-group">
+                            <label for="userType"><i class="fa-solid fa-users"></i> Account Type *</label>
+                            <select id="userType" required>
+                                <option value="">Select account type</option>
+                                <option value="customer">👤 Customer (Parent / Individual)</option>
+                                <option value="ecd">🏫 ECD Centre</option>
+                            </select>
+                            <small class="form-text">Choose the account type that best describes you</small>
+                        </div>
+
+                        <!-- Customer Fields (Parents/Individuals) -->
+                        <div id="customerFields">
+                            <div class="form-group">
+                                <label for="fullName"><i class="fa-solid fa-user"></i> Full Name *</label>
+                                <input type="text" id="fullName" placeholder="John Doe">
+                                <small class="form-text">Your full name as it appears on ID</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone"><i class="fa-solid fa-phone"></i> Phone Number *</label>
+                                <input type="tel" id="phone" placeholder="+27 00 000 0000">
+                                <small class="form-text">South African phone number</small>
+                            </div>
+                        </div>
+
+                        <!-- ECD Centre Fields -->
+                        <div id="ecdfields" style="display: none;">
+                            <div class="form-group">
+                                <label for="centreName"><i class="fa-solid fa-building"></i> ECD Centre Name *</label>
+                                <input type="text" id="centreName" placeholder="e.g., Sunshine ECD Centre">
+                            </div>
+                            <div class="form-group">
+                                <label for="ownerName"><i class="fa-solid fa-user-tie"></i> Owner / Principal Name *</label>
+                                <input type="text" id="ownerName" placeholder="Full name of owner/principal">
+                            </div>
+                            <div class="form-group">
+                                <label for="ecdPhone"><i class="fa-solid fa-phone"></i> Centre Phone Number *</label>
+                                <input type="tel" id="ecdPhone" placeholder="+27 00 000 0000">
+                            </div>
+                            <div class="form-group">
+                                <label for="province"><i class="fa-solid fa-map-marker-alt"></i> Province *</label>
+                                <select id="province">
+                                    <option value="">Select Province</option>
+                                    <option value="Gauteng">Gauteng</option>
+                                    <option value="Western Cape">Western Cape</option>
+                                    <option value="KwaZulu-Natal">KwaZulu-Natal</option>
+                                    <option value="Eastern Cape">Eastern Cape</option>
+                                    <option value="Free State">Free State</option>
+                                    <option value="Mpumalanga">Mpumalanga</option>
+                                    <option value="Limpopo">Limpopo</option>
+                                    <option value="North West">North West</option>
+                                    <option value="Northern Cape">Northern Cape</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="dsdNumber"><i class="fa-solid fa-id-card"></i> DSD Registration Number</label>
+                                <input type="text" id="dsdNumber" placeholder="Optional - for registered ECD centres">
+                                <small class="form-text">Department of Social Development registration number</small>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="registerEmail"><i class="fa-solid fa-envelope"></i> Email Address *</label>
+                            <input type="email" id="registerEmail" placeholder="your@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="registerPassword"><i class="fa-solid fa-lock"></i> Password *</label>
+                            <input type="password" id="registerPassword" placeholder="Create a password (min 6 characters)" required>
+                            <small class="form-text">Password must be at least 6 characters long</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirmPassword"><i class="fa-solid fa-lock"></i> Confirm Password *</label>
+                            <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+                        </div>
+
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="termsAgree" required>
+                            <label for="termsAgree">
+                                I agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="portal-btn">
+                            <i class="fa-solid fa-user-plus"></i> Create Account
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- User Dashboard (shown when logged in) -->
+            <div id="userDashboard" style="display: none;">
+                <div class="dashboard-header">
+                    <div>
+                        <h2><i class="fa-solid fa-user-circle"></i> Welcome, <span id="userName"></span>!</h2>
+                        <p id="userTypeBadge" class="user-type-badge"></p>
+                    </div>
+                    <button id="logoutBtn" class="logout-btn">
+                        <i class="fa-solid fa-sign-out-alt"></i> Logout
+                    </button>
+                </div>
+
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <i class="fa-solid fa-shopping-cart"></i>
+                        <h3>Cart Items</h3>
+                        <p id="cartItemCount">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-piggy-bank"></i>
+                        <h3>Savings Balance</h3>
+                        <p id="savingsBalanceDisplay">R0.00</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <h3>Orders</h3>
+                        <p id="orderCount">0</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-actions">
+                    <button onclick="window.location.href='shop.html'" class="dashboard-btn">
+                        <i class="fa-solid fa-shop"></i> Continue Shopping
+                    </button>
+                    <button onclick="checkout()" class="dashboard-btn primary">
+                        <i class="fa-solid fa-credit-card"></i> Checkout
+                    </button>
+                </div>
+
+                <div class="order-history">
+                    <h3><i class="fa-solid fa-history"></i> Order History</h3>
+                    <div id="orderHistoryList" class="order-list">
+                        <p class="no-orders">No orders yet. Start shopping!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZimiseTPX Stationery - Shop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                ZimiseTPX Stationery
+            </div>
+            <div class="actions">
+                <a href="#" class="action-btn" id="cartBtn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    Cart
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <a href="profile.html" class="action-btn" id="profileBtn">
+                    <i class="fa-solid fa-user"></i>
+                    Profile
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="divider"></div>
+
+    <nav class="center-menu">
+        <a href="index.html">HOME</a>
+        <a href="ecd.html">ECD</a>
+        <a href="shop.html">SHOP</a>
+        <a href="chatbot.html">CHATBOT</a>
+    </nav>
+
+    <div class="page-container">
+        <h1>Our Stationery Shop</h1>
+        <p>Quality stationery supplies for every need</p>
+
+        <!-- Categories Section -->
+        <div class="categories-section">
+            <!-- Writing Category -->
+            <div class="category-card" data-category="writing">
+                <div class="category-image-bg">
+                    <img src="essential.png" alt="Essential Stationery & Writing Tools">
+                </div>
+                <div class="category-overlay">
+                    <h2>Writing</h2>
+                    <p class="category-desc">Essential Stationery & Writing Tools</p>
+                    <div class="category-tags">
+                        <span>Crayons</span>
+                        <span>Pencils</span>
+                        <span>Markers</span>
+                        <span>Rulers</span>
+                        <span>Erasers</span>
+                    </div>
+                    <button class="view-category-btn" data-category="writing">Browse Writing Tools <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Art Category -->
+            <div class="category-card" data-category="art">
+                <div class="category-image-bg">
+                    <img src="creative supply.png" alt="Art & Creative Supplies">
+                </div>
+                <div class="category-overlay">
+                    <h2>Art</h2>
+                    <p class="category-desc">Art & Creative Supplies</p>
+                    <div class="category-tags">
+                        <span>Finger Paints</span>
+                        <span>Watercolours</span>
+                        <span>Clay</span>
+                        <span>Collage</span>
+                    </div>
+                    <button class="view-category-btn" data-category="art">Browse Art Supplies <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Educational Category -->
+            <div class="category-card" data-category="educational">
+                <div class="category-image-bg">
+                    <img src="kits and puzzles.jpg" alt="Educational Kits & Puzzles">
+                </div>
+                <div class="category-overlay">
+                    <h2>Educational</h2>
+                    <p class="category-desc">Educational Kits & Puzzles</p>
+                    <div class="category-tags">
+                        <span>Number Puzzles</span>
+                        <span>Flash Cards</span>
+                        <span>Learning Kits</span>
+                    </div>
+                    <button class="view-category-btn" data-category="educational">Browse Educational Items <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Classroom Category -->
+            <div class="category-card" data-category="classroom">
+                <div class="category-image-bg">
+                    <img src="download.jpg" alt="Classroom Consumables & Supplies">
+                </div>
+                <div class="category-overlay">
+                    <h2>Classroom</h2>
+                    <p class="category-desc">Classroom Consumables & Supplies</p>
+                    <div class="category-tags">
+                        <span>Bulk Paper</span>
+                        <span>Glue Sticks</span>
+                        <span>Scissors</span>
+                        <span>Chart Papers</span>
+                    </div>
+                    <button class="view-category-btn" data-category="classroom">Browse Classroom Items <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Savings Pocket Section - Withdraw Removed -->
+        <div class="savings-pocket-section">
+            <div class="savings-header">
+                <i class="fa-solid fa-piggy-bank"></i>
+                <h2>Savings Pocket</h2>
+                <p>Save now · Spend on stationery anytime</p>
+                <div class="savings-note">
+                    <i class="fa-solid fa-lock"></i> Funds are locked for stationery purchases only
+                </div>
+            </div>
+
+            <div class="savings-container">
+                <div class="balance-card">
+                    <div class="balance-icon">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+                    <div class="balance-info">
+                        <h3>Your Savings</h3>
+                        <div class="balance-amount">
+                            <span class="currency">R</span>
+                            <span id="availableBalance">0.00</span>
+                        </div>
+                        <p class="balance-update">Available for stationery purchases</p>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="action-tab active" data-action="deposit"><i class="fa-solid fa-circle-plus"></i> Deposit</button>
+                    <button class="action-tab" data-action="history"><i class="fa-solid fa-clock-rotate-left"></i> History</button>
+                </div>
+
+                <div class="transaction-form" id="transactionForm">
+                    <div class="quick-amounts">
+                        <h4>Quick amounts</h4>
+                        <div class="amount-buttons">
+                            <button class="quick-amount" data-amount="50">R50</button>
+                            <button class="quick-amount" data-amount="100">R100</button>
+                            <button class="quick-amount" data-amount="250">R250</button>
+                            <button class="quick-amount" data-amount="500">R500</button>
+                            <button class="quick-amount" data-amount="1000">R1000</button>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="amount"><i class="fa-solid fa-money-bill"></i> Amount (R)</label>
+                        <input type="number" id="amount" placeholder="Enter amount" step="0.01" min="0.01">
+                    </div>
+                    <div class="form-group">
+                        <label for="note"><i class="fa-solid fa-pen"></i> Note</label>
+                        <input type="text" id="note" placeholder="e.g., Term 1 stationery fund">
+                    </div>
+                    <div class="form-group">
+                        <label for="paymentMethod"><i class="fa-solid fa-credit-card"></i> Payment method</label>
+                        <select id="paymentMethod">
+                            <option value="EFT / Bank Transfer">EFT / Bank Transfer</option>
+                            <option value="Credit Card">Credit Card</option>
+                            <option value="Debit Card">Debit Card</option>
+                            <option value="Cash Deposit">Cash Deposit</option>
+                        </select>
+                    </div>
+                    <button class="submit-transaction" id="submitTransaction"><i class="fa-solid fa-save"></i> Save to Pocket</button>
+                </div>
+
+                <div class="history-section" id="historySection" style="display: none;">
+                    <div class="history-header">
+                        <h4>Transaction History</h4>
+                        <button id="clearHistoryBtn" class="clear-history"><i class="fa-solid fa-trash"></i> Clear All</button>
+                    </div>
+                    <div class="history-list" id="historyList">
+                        <p class="no-history">No transactions yet</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
